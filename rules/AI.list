@@ -1,4 +1,4 @@
-# AI 服务
+# AI 服务（仅保留高风控核心：OpenAI / Anthropic，默认走家宽）
 
 # OpenAI / ChatGPT / Codex
 DOMAIN-SUFFIX,openai.com
@@ -19,30 +19,23 @@ DOMAIN,cdn.openaimerge.com
 DOMAIN,openaiassets.blob.core.windows.net
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
-# 登录、验证与客服
+# 登录与人机验证（保持与主会话 IP 一致，避免验证死循环）
 DOMAIN-SUFFIX,arkoselabs.com
 DOMAIN-SUFFIX,workos.com
 DOMAIN,images.workoscdn.com
 DOMAIN,workos.imgix.net
-DOMAIN-SUFFIX,ct.sendgrid.net
 DOMAIN-SUFFIX,challenges.cloudflare.com
-DOMAIN,humb.apple.com
-DOMAIN,js.intercomcdn.com
 # 实时语音
 DOMAIN-SUFFIX,chatgpt.livekit.cloud
 DOMAIN-SUFFIX,host.livekit.cloud
 DOMAIN-SUFFIX,turn.livekit.cloud
-# 功能开关、遥测与反馈
+# 功能开关与反馈
 DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN-SUFFIX,statsig.com
 DOMAIN-SUFFIX,statsigapi.net
 DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,prodregistryv2.org
 DOMAIN-SUFFIX,featureassets.org
-DOMAIN,o207216.ingest.sentry.io
-DOMAIN,o33249.ingest.sentry.io
-DOMAIN,o33249.ingest.us.sentry.io
-DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN,openai.qualtrics.com
 
 # Anthropic / Claude
@@ -69,24 +62,11 @@ DOMAIN-SUFFIX,claudemcpcontent.com
 DOMAIN-SUFFIX,servd-anthropic-website.b-cdn.net
 DOMAIN-SUFFIX,anthropic-com.ghost.io
 DOMAIN-SUFFIX,anthropic.com.cdn.cloudflare.net
-# 遥测
-DOMAIN,cdn.usefathom.com
-DOMAIN,o1158394.ingest.us.sentry.io
-DOMAIN,us.sentry.io
-DOMAIN,http-intake.logs.us5.datadoghq.com
-DOMAIN,browser-intake-us5-datadoghq.com
-# 登录、风控与支付
+# 登录、验证与风控依赖（保持与 Claude 主会话 IP 一致）
 DOMAIN-SUFFIX,anthropic.auth0.com
-DOMAIN,fcmtoken.googleapis.com
-DOMAIN,r.stripe.com
-# Claude 使用的共享验证、客服与风控依赖
 DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN-SUFFIX,withpersona.com
 DOMAIN-SUFFIX,yoti.com
-DOMAIN-SUFFIX,intercom.io
-DOMAIN-SUFFIX,intercomcdn.com
-DOMAIN-SUFFIX,intercomassets.com
-DOMAIN-SUFFIX,intercom-messenger.com
 DOMAIN-SUFFIX,siftscience.com
 # API / Console 官方入站地址
 IP-CIDR,153.61.224.0/22,no-resolve
@@ -95,102 +75,3 @@ IP-CIDR6,2607:6bc0::/48,no-resolve
 # 兼容原有地址段
 IP-CIDR,209.249.57.0/24,no-resolve
 IP-CIDR6,2607:6bc0:11::/48,no-resolve
-
-# Grok / xAI
-DOMAIN-SUFFIX,x.ai
-DOMAIN-SUFFIX,grok.com
-DOMAIN-SUFFIX,grokusercontent.com
-DOMAIN-SUFFIX,grokipedia.com
-DOMAIN-SUFFIX,grokbot.com
-
-# Cursor
-DOMAIN-SUFFIX,cursor.com
-DOMAIN-SUFFIX,cursor.sh
-DOMAIN-SUFFIX,cursor.ai
-DOMAIN-SUFFIX,cursorapi.com
-DOMAIN-SUFFIX,cursor-cdn.com
-DOMAIN-SUFFIX,cursorvm.com
-DOMAIN,anysphere-binaries.s3.us-east-1.amazonaws.com
-# 登录
-DOMAIN,accounts.spacex.ai
-DOMAIN,accounts.spacexsi.com
-
-# GitHub Copilot
-DOMAIN-SUFFIX,githubcopilot.com
-DOMAIN,copilot-proxy.githubusercontent.com
-DOMAIN,origin-tracker.githubusercontent.com
-DOMAIN,copilot-workspace.githubnext.com
-DOMAIN,copilotprodattachments.blob.core.windows.net
-# 实时连接
-DOMAIN,production-copilot-host.webpubsub.azure.com
-DOMAIN,production-copilot-host-austriaeast.webpubsub.azure.com
-DOMAIN,production-copilot-host-centralus.webpubsub.azure.com
-DOMAIN,production-copilot-host-centralus-02.webpubsub.azure.com
-DOMAIN,production-copilot-host-eastasia.webpubsub.azure.com
-DOMAIN,production-copilot-host-westus.webpubsub.azure.com
-DOMAIN,production-copilot-host-westus3.webpubsub.azure.com
-# 遥测与功能开关
-DOMAIN,copilot-telemetry.githubusercontent.com
-DOMAIN,copilot-telemetry-service.githubusercontent.com
-DOMAIN,default.exp-tas.com
-
-# Windsurf / Codeium
-DOMAIN-SUFFIX,windsurf.com
-DOMAIN-SUFFIX,codeium.com
-DOMAIN-SUFFIX,codeiumdata.com
-
-# Devin
-DOMAIN-SUFFIX,devin.ai
-DOMAIN-SUFFIX,devinenterprise.com
-DOMAIN,decagon.ai
-
-# JetBrains AI
-DOMAIN-SUFFIX,jetbrains.ai
-DOMAIN-SUFFIX,grazie.ai
-DOMAIN,grazie.aws.intellij.net
-
-# Trae
-DOMAIN-SUFFIX,trae.ai
-DOMAIN,trae-api-sg.mchost.guru
-
-# Manus
-DOMAIN-SUFFIX,manus.im
-DOMAIN-SUFFIX,manus.ai
-DOMAIN-SUFFIX,manus.space
-DOMAIN-SUFFIX,manuscdn.com
-
-# Perplexity
-DOMAIN-SUFFIX,perplexity.ai
-DOMAIN-SUFFIX,perplexity.com
-DOMAIN-SUFFIX,pplx.ai
-DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
-DOMAIN,pplx-res.cloudinary.com
-
-# Hugging Face Hub / Xet / Spaces
-DOMAIN-SUFFIX,huggingface.co
-DOMAIN-SUFFIX,hf.co
-DOMAIN-SUFFIX,hf.space
-
-# 模型 API
-DOMAIN-SUFFIX,groq.com
-DOMAIN-SUFFIX,mistral.ai
-
-# ElevenLabs
-DOMAIN-SUFFIX,elevenlabs.io
-DOMAIN-SUFFIX,elevenlabs.com
-DOMAIN-SUFFIX,elevenlabsusercontent.com
-
-# 创作工具
-DOMAIN-SUFFIX,midjourney.com
-DOMAIN-SUFFIX,stability.ai
-DOMAIN-SUFFIX,dreamstudio.ai
-DOMAIN-SUFFIX,seaart.ai
-DOMAIN-SUFFIX,lovart.ai
-DOMAIN-SUFFIX,heygen.com
-DOMAIN-SUFFIX,invideo.io
-DOMAIN-SUFFIX,dreamfaceapp.com
-
-# 其他 AI 产品
-DOMAIN-SUFFIX,ai.com
-DOMAIN-SUFFIX,genspark.ai
-DOMAIN-SUFFIX,youmind.com

@@ -7,12 +7,6 @@ DOMAIN-SUFFIX,ttlivecdn.com
 DOMAIN-SUFFIX,ttoverseaus.net
 DOMAIN-SUFFIX,ttwstatic.com
 
-# CapCut 的独立 API 和素材域名
-DOMAIN-SUFFIX,capcut.com
-DOMAIN-SUFFIX,capcutapi.com
-DOMAIN-SUFFIX,capcutapi.us
-DOMAIN-SUFFIX,capcutstatic.com
-
 # 自有域名及第三方 CDN 的关键词
 DOMAIN-KEYWORD,tiktok
 DOMAIN-KEYWORD,musical.ly

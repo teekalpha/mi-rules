@@ -29,6 +29,14 @@ DOMAIN-SUFFIX,v2ex.com
 DOMAIN-SUFFIX,linux.do
 DOMAIN-SUFFIX,quora.com
 DOMAIN-SUFFIX,stackoverflow.com
+DOMAIN-SUFFIX,reddit.com
+DOMAIN-SUFFIX,redd.it
+DOMAIN-SUFFIX,redditmail.com
+DOMAIN-SUFFIX,redditmedia.com
+DOMAIN-SUFFIX,redditstatic.com
+DOMAIN-SUFFIX,reddituploads.com
+DOMAIN-SUFFIX,reddituploads.com.cdn-cf.behance.net
+DOMAIN-SUFFIX,reddituploads.com.cdn-cf.dropbox.com
 
 # 办公、协作与文件
 DOMAIN-SUFFIX,notion.so
@@ -53,6 +61,10 @@ DOMAIN-SUFFIX,plot.ly
 DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,amplitude.com
 DOMAIN-SUFFIX,launchdarkly.com
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,intercomcdn.com
+DOMAIN-SUFFIX,intercomassets.com
+DOMAIN-SUFFIX,intercom-messenger.com
 
 # 新闻媒体
 DOMAIN-SUFFIX,nytimes.com
@@ -86,6 +98,43 @@ DOMAIN-SUFFIX,uptodown.com
 
 # 网络工具与服务
 DOMAIN-SUFFIX,lanhai.in
+DOMAIN-SUFFIX,bandwagonhost.com
+DOMAIN-SUFFIX,dmit.io
+DOMAIN-SUFFIX,justmysocks.net
+
+# 常规 AI / 创作工具与剪辑素材（独享代理足够，不占用家宽流量）
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,grokbot.com
+DOMAIN-SUFFIX,manus.im
+DOMAIN-SUFFIX,manus.ai
+DOMAIN-SUFFIX,manus.space
+DOMAIN-SUFFIX,manuscdn.com
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,perplexity.com
+DOMAIN-SUFFIX,pplx.ai
+DOMAIN,ppl-ai-file-upload.s3.amazonaws.com
+DOMAIN,pplx-res.cloudinary.com
+DOMAIN-SUFFIX,elevenlabs.io
+DOMAIN-SUFFIX,elevenlabs.com
+DOMAIN-SUFFIX,elevenlabsusercontent.com
+DOMAIN-SUFFIX,midjourney.com
+DOMAIN-SUFFIX,stability.ai
+DOMAIN-SUFFIX,dreamstudio.ai
+DOMAIN-SUFFIX,seaart.ai
+DOMAIN-SUFFIX,lovart.ai
+DOMAIN-SUFFIX,heygen.com
+DOMAIN-SUFFIX,invideo.io
+DOMAIN-SUFFIX,dreamfaceapp.com
+DOMAIN-SUFFIX,ai.com
+DOMAIN-SUFFIX,genspark.ai
+DOMAIN-SUFFIX,youmind.com
+DOMAIN-SUFFIX,capcut.com
+DOMAIN-SUFFIX,capcutapi.com
+DOMAIN-SUFFIX,capcutapi.us
+DOMAIN-SUFFIX,capcutstatic.com
 
 # 券商
 # 富途 / moomoo
